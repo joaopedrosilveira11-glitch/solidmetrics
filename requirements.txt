@@ -1,0 +1,7 @@
+streamlit
+trimesh
+ezdxf
+customtkinter
+matplotlib
+reportlab
+numpy
